@@ -1,0 +1,7 @@
+{
+  "prowlarr": {
+    "version": "3.1.0.5799",
+    "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.1.0.5799/Prowlarr.master.3.1.0.5799.linux-core-x64.tar.gz",
+    "sha256": "e9c66fd3d2c5e94ca51e2495eb9e99ee16004dc396cac4e74905d1408fe31767"
+  }
+}
