@@ -50,12 +50,10 @@ ENDRUN
 ENV APP_BIN=Prowlarr \
     HOME=/config \
     XDG_CONFIG_HOME=/config \
-    PROWLARR__SERVER__PORT=9696 \
-    PROWLARR__SERVER__URLBASE= \
     PROWLARR__LOG__ANALYTICSENABLED=False
 EXPOSE 9696
 HEALTHCHECK --interval=30s --timeout=5s --start-period=90s --retries=5 \
-  CMD curl -fsS "http://localhost:${PROWLARR__SERVER__PORT}${PROWLARR__SERVER__URLBASE}/ping" || exit 1
+  CMD [ "curl", "-fsSg", "-o", "/dev/null", "--max-time", "2", "-K", "/tmp/healthcheck.curl" ]
 VOLUME [ "/config" ]
 USER nonroot
 ENTRYPOINT [ "/entry.sh" ]
