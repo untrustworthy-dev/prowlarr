@@ -37,6 +37,15 @@ case ${PROWLARR_TRUST_SUBNET:-} in
         ;;
 esac
 
+case ${PROWLARR__SERVER__ALLOWEDHOSTS:+set}:$PROWLARR__SERVER__BINDADDRESS in
+    :*|*:0.0.0.0|*:::) ;;
+    *)
+        PROWLARR__SERVER__ALLOWEDHOSTS=$PROWLARR__SERVER__ALLOWEDHOSTS,$PROWLARR__SERVER__BINDADDRESS
+        export PROWLARR__SERVER__ALLOWEDHOSTS
+        echo "Setting Prowlarr allowed hosts to ${PROWLARR__SERVER__ALLOWEDHOSTS}"
+        ;;
+esac
+
 _cfg_port=${PROWLARR_PORT:-}
 _cfg_port=${_cfg_port#"${_cfg_port%%[!0]*}"}
 case $_cfg_port in
