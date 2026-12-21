@@ -1,7 +1,7 @@
 {
   "prowlarr": {
-    "version": "3.2.0.5840",
-    "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.0.5840/Prowlarr.develop.3.2.0.5840.linux-core-x64.tar.gz",
-    "sha256": "3a9a1c4568a3b4a8c8f7b5373a731599cab99c242b710ce5aa7d91c8f793ecac"
+    "version": "3.2.1.5871",
+    "url": "https://github.com/Prowlarr/Prowlarr/releases/download/v3.2.1.5871/Prowlarr.master.3.2.1.5871.linux-core-x64.tar.gz",
+    "sha256": "70997b717873236879c997141d52d30f767aad8f5c0bdb230559262a7c675593"
   }
 }
